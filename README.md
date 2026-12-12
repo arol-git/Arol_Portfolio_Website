@@ -1,12 +1,17 @@
-# Arol — Portfolio website
+# Arol Yemeli Tchoffo | Portfolio
 
-## Publish free with GitHub Pages
-1. Open https://github.com/arol-git and create a public repository named `portfolio-lionbridge`.
-2. Upload `index.html` to the repository root and commit.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. Wait for publication. GitHub will display the public URL in the Pages settings. It should look like `https://arol-git.github.io/portfolio-lionbridge/`.
+A responsive, single-page portfolio for remote French-language and digital support projects.
 
-Check the public URL in a private browser window before submitting it.
+## Live site
 
-The samples are explicitly labelled illustrative; no paid transcription experience is claimed. Edit any detail that is inaccurate before publishing.
+Once GitHub Pages is enabled, the site is available at:
+https://arol-git.github.io/Arol_Portfolio_Website/
+
+## Publish with GitHub Pages
+
+1. Open the repository settings and select **Pages**.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Choose the `main` branch and `/ (root)`, then save.
+4. Wait for the deployment to finish; GitHub Pages will show the published URL.
+
+The work samples are illustrative examples, not claims of paid client experience. Review all profile details for accuracy before sharing the site with employers or clients.
